@@ -1,0 +1,7 @@
+anomaly,lookalike,subset,n_anomalous,n_legitimate,c2st_auc,offgrid_e4_entropy_h,offgrid_e5_entropy_c,offgrid_e6_time_char,offgrid_any,lookalike_offgrid_e4_entropy_h,lookalike_offgrid_e5_entropy_c,lookalike_offgrid_e6_time_char
+anomaly_hybrid_pki,normal_mlkem768_rsa_cert,all,3504,3500,0.9568111437499395,0.5,0.7671232876712328,0.7890981735159818,0.8524543378995434,0.0,0.0,0.0
+anomaly_hybrid_pki,normal_mlkem768_rsa_cert,exact copies,504,3500,0.5171259217350307,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+anomaly_hybrid_pki,normal_mlkem768_rsa_cert,altered,3000,3500,0.9816425396825397,0.584,0.896,0.9216666666666666,0.9956666666666667,0.0,0.0,0.0
+net_high_loss_pqc,normal_mlkem768_mldsa65_cert,all,3457,3500,0.956482932222436,0.5672548452415389,0.4269597917269309,0.7966444894417125,0.846109343361296,0.0,0.0,0.0
+net_high_loss_pqc,normal_mlkem768_mldsa65_cert,exact copies,502,3500,0.5593397076850543,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+net_high_loss_pqc,normal_mlkem768_mldsa65_cert,altered,2955,3500,0.9875390379502053,0.6636209813874788,0.49949238578680205,0.9319796954314721,0.9898477157360406,0.0,0.0,0.0

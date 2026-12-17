@@ -1,0 +1,30 @@
+quantity,value
+run1: loss sessions with handshake > 200 ms,0.196875
+run1: legitimate with handshake > 200 ms,0.0002777777777777778
+"run1: ML-KEM-768 server first flight, RSA-2048 (B)",3291.0
+run1: ... mixed chain (B),8042.0
+run1: ... ML-DSA-65 (B),15814.0
+run2: loss sessions with handshake > 200 ms,0.196875
+run2: legitimate with handshake > 200 ms,0.0002777777777777778
+run1: mean payload packets per loss session,38.5625
+run1: predicted share with no payload drop,0.0758079953563717
+run1: loss sessions without evidence,0.20937499999999998
+hs1: loss sessions with >=1 drop,472.0
+hs1: ... of which duration > legitimate p99,151.0
+hs1: legitimate p99 duration (ms),13.354150000005287
+"hs1: legitimate p99 duration, ML-KEM-768 + ML-DSA-65 (ms)",13.354150000005287
+"hs2: legitimate p99 duration, ML-KEM-768 + ML-DSA-65 (ms)",14.503840000013488
+hs1+hs2: loss sessions with >=1 drop,1748.0
+hs1+hs2: ... of which duration > own-run legitimate p99,443.0
+hs1: median duration x25519+ecdsa_p256 (ms),4.032000000003144
+hs1: median duration x25519+ecdsa_p384 (ms),6.4480000000060045
+hs1: median duration x25519+rsa (ms),4.292999999989888
+hs1: median duration x25519+rsa3072 (ms),5.861999999979162
+hs1: ClientHello length mlkem1024 (B),1759.0
+hs1: ClientHello length mlkem768 (B),1375.0
+hs1: ClientHello length x25519 (B),231.0
+hs1: ClientHello length x25519mlkem768 (B),1407.0
+"CIC: Spearman run_idx vs flow duration, X25519 + ECDSA P-256",0.004743777255403483
+CIC: client record length mlkem1024 (B),1813.0
+CIC: client record length mlkem768 (B),1429.0
+CIC: client record length x25519 (B),285.0

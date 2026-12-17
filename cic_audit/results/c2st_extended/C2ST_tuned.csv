@@ -1,0 +1,9 @@
+scenario,lookalike,folds,learner,auc_mean,auc_min,auc_max,most_common_params
+anomaly_hybrid_pki,normal_mlkem768_rsa_cert,plain,HGB_tuned,0.5175086666666667,0.5132114285714287,0.5230474285714286,"{'l2_regularization': 0.0, 'learning_rate': 0.05, 'max_leaf_nodes': 7, 'min_samples_leaf': 40}"
+anomaly_hybrid_pki,normal_mlkem768_rsa_cert,plain,kNN_tuned,0.49527257142857145,0.491514,0.49825114285714284,"{'kneighborsclassifier__n_neighbors': 1, 'kneighborsclassifier__p': 2}"
+anomaly_hybrid_pki,normal_mlkem768_rsa_cert,fingerprint,HGB_tuned,0.5175977142857143,0.5163177142857143,0.5189,"{'l2_regularization': 0.0, 'learning_rate': 0.05, 'max_leaf_nodes': 7, 'min_samples_leaf': 40}"
+anomaly_hybrid_pki,normal_mlkem768_rsa_cert,fingerprint,kNN_tuned,0.4973158095238095,0.49250371428571427,0.5013682857142857,"{'kneighborsclassifier__n_neighbors': 15, 'kneighborsclassifier__p': 1}"
+net_high_loss_pqc,normal_mlkem768_mldsa65_cert,plain,HGB_tuned,0.5532790476190477,0.54481,0.5580851428571428,"{'l2_regularization': 0.0, 'learning_rate': 0.05, 'max_leaf_nodes': 7, 'min_samples_leaf': 5}"
+net_high_loss_pqc,normal_mlkem768_mldsa65_cert,plain,kNN_tuned,0.526234,0.5233831428571429,0.5293277142857142,"{'kneighborsclassifier__n_neighbors': 5, 'kneighborsclassifier__p': 2}"
+net_high_loss_pqc,normal_mlkem768_mldsa65_cert,fingerprint,HGB_tuned,0.5504701904761905,0.5471662857142857,0.5543668571428572,"{'l2_regularization': 0.0, 'learning_rate': 0.05, 'max_leaf_nodes': 7, 'min_samples_leaf': 5}"
+net_high_loss_pqc,normal_mlkem768_mldsa65_cert,fingerprint,kNN_tuned,0.5280307619047618,0.5110131428571428,0.5402554285714285,"{'kneighborsclassifier__n_neighbors': 5, 'kneighborsclassifier__p': 2}"

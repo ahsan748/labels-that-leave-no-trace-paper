@@ -1,0 +1,9 @@
+,value
+flagged_anomalies,2510
+flagged_legitimate,0
+rule_recall,0.500998003992016
+scenarios_flagged,6
+scenarios_rule_negative,5
+taskB_ceiling,0.6
+nan_rows_outside_rule_flag,0
+x11ec_scenarios,model_gray_rsa_mimicry

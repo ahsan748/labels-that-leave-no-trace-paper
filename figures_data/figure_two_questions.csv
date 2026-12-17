@@ -1,0 +1,12 @@
+scenario,lookalike,auc_rf,auc_lr,auc_knn,verdict
+anomaly_hybrid_pki,normal_mlkem768_rsa_cert,0.519,0.501,0.493,3
+net_high_loss_pqc,normal_mlkem768_mldsa65_cert,0.553,0.544,0.512,2
+anomaly_pqc_over_tls12,normal_mlkem768_mldsa65_cert,1.0,1.0,1.0,0
+anomaly_kem_mismatch,normal_mlkem768_mldsa65_cert,1.0,1.0,0.999,0
+model_gray_rsa_mimicry,normal_mlkem768_mldsa65_cert,1.0,1.0,1.0,1
+net_high_jitter_classic,normal_X25519_ecdsa_p384_cert,1.0,1.0,1.0,0
+net_high_latency_pqc,normal_X25519_rsa3072_cert,1.0,1.0,1.0,0
+raf_alg_mismatch,normal_mlkem768_mldsa65_cert,1.0,1.0,1.0,0
+raf_downgrade_overt,normal_mlkem768_rsa_cert,1.0,1.0,1.0,0
+raf_robustness_malformed_keyshare,normal_mlkem1024_mldsa65_cert,1.0,1.0,1.0,0
+threat_data_exfil,normal_mlkem768_mldsa65_cert,1.0,1.0,1.0,3

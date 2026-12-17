@@ -1,0 +1,13 @@
+group,fs,threshold,held_rate
+mlkem1024,S1_full,fpr1,0.6668783068783068
+mlkem1024,S1_full,valF1,0.021841269841269842
+mlkem1024,S3_traffic_behaviour,fpr1,0.17946031746031746
+mlkem1024,S3_traffic_behaviour,valF1,0.00016931216931216931
+mlkem768,S1_full,fpr1,1.0
+mlkem768,S1_full,valF1,0.9365714285714285
+mlkem768,S3_traffic_behaviour,fpr1,0.3064656084656085
+mlkem768,S3_traffic_behaviour,valF1,0.004433862433862434
+x25519,S1_full,fpr1,0.9962063492063492
+x25519,S1_full,valF1,0.6901746031746031
+x25519,S3_traffic_behaviour,fpr1,0.9101587301587303
+x25519,S3_traffic_behaviour,valF1,0.7637936507936508

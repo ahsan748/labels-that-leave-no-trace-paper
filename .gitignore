@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Not redistributed (see DATA_NOT_INCLUDED.md)
+cic_audit/results/RECORD_supported_labels.csv
+cic_audit/results/indep/INDEP_sample_records.txt
+*.pcap
+*.pcapng
+!testbed/data/ch1/*.pcap
+*.key

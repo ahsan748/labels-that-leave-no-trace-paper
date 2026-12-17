@@ -1,0 +1,9 @@
+,value
+handshake_tail_loss,0.221875
+handshake_tail_legit,0.01
+full_session_loss,0.51875
+full_session_legit,0.01
+composite_loss,0.80625
+retrans_loss,0.665625
+retrans_legit,0.001388888888888889
+predicted_no_payload_drop,0.07382892057524

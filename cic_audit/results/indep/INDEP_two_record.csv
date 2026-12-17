@@ -1,0 +1,4 @@
+scenario,with_server_record,identity_holds
+anomaly_kem_mismatch,500,500
+anomaly_pqc_over_tls12,500,500
+raf_alg_mismatch,500,500

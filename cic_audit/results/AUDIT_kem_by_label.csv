@@ -1,0 +1,5 @@
+kem,legitimate,anomalous,anomaly_share
+mlkem1024,10500,0,0.0
+mlkem768,10500,3500,0.25
+other,0,1010,1.0
+x25519,14000,500,0.034482758620689655

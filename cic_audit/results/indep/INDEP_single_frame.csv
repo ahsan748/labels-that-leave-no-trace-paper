@@ -1,0 +1,3 @@
+scenario,n,no_server_record,identity_holds,zero_duration
+model_gray_rsa_mimicry,500,500,493,493
+threat_data_exfil,500,500,493,493

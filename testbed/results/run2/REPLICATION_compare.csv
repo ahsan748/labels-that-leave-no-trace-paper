@@ -1,0 +1,39 @@
+,run1,run2,diff
+H1 hybrid PKI C2ST RF (min over KEMs),0.9999,0.9999,0.0
+H1 hybrid PKI C2ST LR pooled,0.6686,0.6568,-0.0118
+"H2 loss, all, RF",0.9146,0.9323,0.0178
+"H2a loss, retransmission, RF",1.0,0.9999,-0.0001
+"H2b loss, no retransmission, RF",0.7563,0.7853,0.029
+loss sessions with retransmission,0.6562,0.6656,0.0094
+loss sessions with no evidence,0.2094,0.1938,-0.0156
+H4 X25519MLKEM768 normals flagged,1.0,1.0,0.0
+H4 other normals flagged,0.0,0.0,0.0
+H5 XGB T1 recall,0.9404,0.9411,0.0007
+H5 XGB T1 precision,0.9767,0.9836,0.0069
+H5 XGB T1 FPR,0.0125,0.0087,-0.0038
+H5 XGB T4 recall,0.7158,0.7155,-0.0003
+H5 loss recall,0.7562,0.7672,0.011
+H5 jitter recall,0.8734,0.8734,0.0
+H3 mlkem1024 held normals flagged T1 fpr1,0.7152,0.8533,0.1382
+H3 mlkem1024 T4 fpr1,0.0179,0.0141,-0.0038
+H3b mlkem1024 T1 fpr1,0.1288,0.1815,0.0527
+H3b mlkem1024 T4 fpr1,0.016,0.013,-0.003
+H3 mlkem768 held normals flagged T1 fpr1,0.6171,0.6049,-0.0122
+H3 mlkem768 T4 fpr1,0.0107,0.0149,0.0042
+H3b mlkem768 T1 fpr1,0.1297,0.1433,0.0136
+H3b mlkem768 T4 fpr1,0.0112,0.0138,0.0026
+H3 x25519 held normals flagged T1 fpr1,0.9939,0.9988,0.0049
+H3 x25519 T4 fpr1,0.0213,0.0207,-0.0006
+H3b x25519 T1 fpr1,0.5313,0.5377,0.0064
+H3b x25519 T4 fpr1,0.0178,0.0151,-0.0027
+H3 x25519mlkem768 held normals flagged T1 fpr1,0.9979,0.9992,0.0012
+H3 x25519mlkem768 T4 fpr1,0.0094,0.0143,0.0049
+H3b x25519mlkem768 T1 fpr1,0.2796,0.0889,-0.1907
+H3b x25519mlkem768 T4 fpr1,0.0101,0.0149,0.0048
+attack-out data_exfil T3 fpr1,0.3479,0.348,0.0001
+attack-out downgrade_hrr T3 fpr1,0.0025,0.0064,0.0039
+attack-out high_jitter T3 fpr1,0.1894,0.2045,0.0151
+attack-out high_latency T3 fpr1,1.0,1.0,0.0
+attack-out high_loss T3 fpr1,0.3969,0.355,-0.0419
+attack-out hybrid_pki T3 fpr1,0.0018,0.0039,0.0021
+attack-out kem_mismatch T3 fpr1,0.0,0.0,0.0

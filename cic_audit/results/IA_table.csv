@@ -1,0 +1,12 @@
+scenario,n,unique_vectors,exact_normal_twin_rows,round3_normal_twin_rows,lookalike,nearest_share,auc_rf,auc_rf_sd,auc_lr,auc_knn,auc_rf_vs_all_normals,perm_p_rf,max_ks,identical_constant_features
+anomaly_hybrid_pki,500,500,0,0,normal_mlkem768_rsa_cert,1.0,0.519,0.025,0.501,0.493,0.952,0.12871287128712872,0.038,28
+net_high_loss_pqc,500,500,1,1,normal_mlkem768_mldsa65_cert,0.974,0.553,0.022,0.544,0.512,0.954,0.009900990099009901,0.09,27
+anomaly_pqc_over_tls12,500,397,0,0,normal_mlkem768_mldsa65_cert,1.0,1.0,0.0,1.0,1.0,1.0,,1.0,11
+anomaly_kem_mismatch,500,331,0,0,normal_mlkem768_mldsa65_cert,1.0,1.0,0.0,1.0,0.999,1.0,,1.0,24
+model_gray_rsa_mimicry,500,20,0,0,normal_mlkem768_mldsa65_cert,1.0,1.0,0.0,1.0,1.0,1.0,,1.0,19
+net_high_jitter_classic,500,500,0,0,normal_X25519_ecdsa_p384_cert,0.468,1.0,0.0,1.0,1.0,1.0,,1.0,26
+net_high_latency_pqc,500,500,0,0,normal_X25519_rsa3072_cert,1.0,1.0,0.0,1.0,1.0,1.0,,1.0,22
+raf_alg_mismatch,500,342,0,0,normal_mlkem768_mldsa65_cert,1.0,1.0,0.0,1.0,1.0,1.0,,1.0,24
+raf_downgrade_overt,500,500,0,0,normal_mlkem768_rsa_cert,0.998,1.0,0.0,1.0,1.0,1.0,,1.0,25
+raf_robustness_malformed_keyshare,10,10,0,0,normal_mlkem1024_mldsa65_cert,1.0,1.0,0.0,1.0,1.0,1.0,,1.0,12
+threat_data_exfil,500,20,0,0,normal_mlkem768_mldsa65_cert,1.0,1.0,0.0,1.0,1.0,1.0,,1.0,23

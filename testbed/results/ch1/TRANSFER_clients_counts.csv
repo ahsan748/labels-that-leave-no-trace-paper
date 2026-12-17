@@ -1,0 +1,10 @@
+client,configs,flag_all,flag_none
+chromium,12,6,6
+go_default,12,6,6
+python35_X25519MLKEM768,12,6,6
+python35_default,12,6,6
+sclient_X25519MLKEM768,12,6,6
+sclient_X25519MLKEM768_nosni,12,6,6
+sclient_default,12,6,6
+sclient_default_nosni,12,6,6
+tlsapp_X25519MLKEM768,12,4,8

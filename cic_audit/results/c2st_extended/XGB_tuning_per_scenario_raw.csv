@@ -1,0 +1,257 @@
+seed,xgb,params,scenario,n,recall
+0,default,{},anomaly_hybrid_pki,100,0.0
+0,default,{},anomaly_kem_mismatch,100,1.0
+0,default,{},anomaly_pqc_over_tls12,99,1.0
+0,default,{},model_gray_rsa_mimicry,16,1.0
+0,default,{},net_high_jitter_classic,100,1.0
+0,default,{},net_high_latency_pqc,100,1.0
+0,default,{},net_high_loss_pqc,100,0.03
+0,default,{},raf_alg_mismatch,107,1.0
+0,default,{},raf_downgrade_overt,100,1.0
+0,default,{},raf_robustness_malformed_keyshare,2,1.0
+0,default,{},threat_data_exfil,98,1.0
+0,default,{},ALL_anomalies,922,0.7863340563991323
+0,default,{},FPR_legit,7000,0.00014285714285714287
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_kem_mismatch,100,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_pqc_over_tls12,99,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",model_gray_rsa_mimicry,16,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_loss_pqc,100,0.03
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_alg_mismatch,107,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",threat_data_exfil,98,1.0
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",ALL_anomalies,922,0.7863340563991323
+0,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",FPR_legit,7000,0.00014285714285714287
+1,default,{},anomaly_hybrid_pki,100,0.0
+1,default,{},anomaly_kem_mismatch,95,1.0
+1,default,{},anomaly_pqc_over_tls12,100,1.0
+1,default,{},model_gray_rsa_mimicry,9,1.0
+1,default,{},net_high_jitter_classic,100,1.0
+1,default,{},net_high_latency_pqc,100,1.0
+1,default,{},net_high_loss_pqc,100,0.05
+1,default,{},raf_alg_mismatch,81,1.0
+1,default,{},raf_downgrade_overt,100,1.0
+1,default,{},raf_robustness_malformed_keyshare,2,1.0
+1,default,{},threat_data_exfil,41,1.0
+1,default,{},ALL_anomalies,828,0.7644927536231884
+1,default,{},FPR_legit,7000,0.0007142857142857143
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_kem_mismatch,95,1.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_pqc_over_tls12,100,1.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",model_gray_rsa_mimicry,9,1.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_loss_pqc,100,0.07
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_alg_mismatch,81,1.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_downgrade_overt,100,0.99
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",threat_data_exfil,41,1.0
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",ALL_anomalies,828,0.7657004830917874
+1,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",FPR_legit,7000,0.0012857142857142856
+2,default,{},anomaly_hybrid_pki,100,0.0
+2,default,{},anomaly_kem_mismatch,100,1.0
+2,default,{},anomaly_pqc_over_tls12,100,1.0
+2,default,{},model_gray_rsa_mimicry,35,1.0
+2,default,{},net_high_jitter_classic,100,1.0
+2,default,{},net_high_latency_pqc,100,1.0
+2,default,{},net_high_loss_pqc,100,0.02
+2,default,{},raf_alg_mismatch,87,1.0
+2,default,{},raf_downgrade_overt,100,1.0
+2,default,{},raf_robustness_malformed_keyshare,2,1.0
+2,default,{},ALL_anomalies,824,0.7597087378640777
+2,default,{},FPR_legit,7000,0.00028571428571428574
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_kem_mismatch,100,1.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_pqc_over_tls12,100,1.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",model_gray_rsa_mimicry,35,1.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_loss_pqc,100,0.02
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_alg_mismatch,87,1.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",ALL_anomalies,824,0.7597087378640777
+2,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",FPR_legit,7000,0.00028571428571428574
+3,default,{},anomaly_hybrid_pki,100,0.0
+3,default,{},anomaly_kem_mismatch,97,1.0
+3,default,{},anomaly_pqc_over_tls12,94,1.0
+3,default,{},model_gray_rsa_mimicry,14,1.0
+3,default,{},net_high_jitter_classic,100,1.0
+3,default,{},net_high_latency_pqc,100,1.0
+3,default,{},net_high_loss_pqc,100,0.05
+3,default,{},raf_alg_mismatch,89,1.0
+3,default,{},raf_downgrade_overt,100,1.0
+3,default,{},raf_robustness_malformed_keyshare,2,1.0
+3,default,{},threat_data_exfil,9,1.0
+3,default,{},ALL_anomalies,805,0.7577639751552795
+3,default,{},FPR_legit,6999,0.0004286326618088298
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_kem_mismatch,97,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_pqc_over_tls12,94,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",model_gray_rsa_mimicry,14,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_loss_pqc,100,0.05
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_alg_mismatch,89,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",threat_data_exfil,9,1.0
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",ALL_anomalies,805,0.7577639751552795
+3,tuned,"{'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}",FPR_legit,6999,0.0004286326618088298
+4,default,{},anomaly_hybrid_pki,100,0.0
+4,default,{},anomaly_kem_mismatch,100,1.0
+4,default,{},anomaly_pqc_over_tls12,100,1.0
+4,default,{},model_gray_rsa_mimicry,48,1.0
+4,default,{},net_high_jitter_classic,100,1.0
+4,default,{},net_high_latency_pqc,100,1.0
+4,default,{},net_high_loss_pqc,100,0.02
+4,default,{},raf_alg_mismatch,89,1.0
+4,default,{},raf_downgrade_overt,100,1.0
+4,default,{},raf_robustness_malformed_keyshare,2,1.0
+4,default,{},threat_data_exfil,33,1.0
+4,default,{},ALL_anomalies,872,0.7729357798165137
+4,default,{},FPR_legit,7000,0.00014285714285714287
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_kem_mismatch,100,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_pqc_over_tls12,100,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",model_gray_rsa_mimicry,48,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_loss_pqc,100,0.03
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_alg_mismatch,89,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",threat_data_exfil,33,1.0
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",ALL_anomalies,872,0.7740825688073395
+4,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",FPR_legit,7000,0.00042857142857142855
+5,default,{},anomaly_hybrid_pki,100,0.0
+5,default,{},anomaly_kem_mismatch,97,1.0
+5,default,{},anomaly_pqc_over_tls12,100,1.0
+5,default,{},model_gray_rsa_mimicry,75,1.0
+5,default,{},net_high_jitter_classic,100,0.99
+5,default,{},net_high_latency_pqc,100,1.0
+5,default,{},net_high_loss_pqc,100,0.0
+5,default,{},raf_alg_mismatch,82,1.0
+5,default,{},raf_downgrade_overt,100,1.0
+5,default,{},raf_robustness_malformed_keyshare,2,1.0
+5,default,{},threat_data_exfil,1,1.0
+5,default,{},ALL_anomalies,857,0.7654609101516919
+5,default,{},FPR_legit,7000,0.00028571428571428574
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_kem_mismatch,97,1.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_pqc_over_tls12,100,1.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",model_gray_rsa_mimicry,75,1.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_jitter_classic,100,0.99
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_loss_pqc,100,0.01
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_alg_mismatch,82,1.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",threat_data_exfil,1,1.0
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",ALL_anomalies,857,0.7666277712952159
+5,tuned,"{'max_depth': 10, 'learning_rate': 0.3, 'min_child_weight': 1}",FPR_legit,7000,0.00028571428571428574
+6,default,{},anomaly_hybrid_pki,100,0.0
+6,default,{},anomaly_kem_mismatch,92,1.0
+6,default,{},anomaly_pqc_over_tls12,100,1.0
+6,default,{},model_gray_rsa_mimicry,10,1.0
+6,default,{},net_high_jitter_classic,100,0.99
+6,default,{},net_high_latency_pqc,100,1.0
+6,default,{},net_high_loss_pqc,100,0.04
+6,default,{},raf_alg_mismatch,103,1.0
+6,default,{},raf_downgrade_overt,100,1.0
+6,default,{},raf_robustness_malformed_keyshare,2,1.0
+6,default,{},threat_data_exfil,90,1.0
+6,default,{},ALL_anomalies,897,0.7803790412486065
+6,default,{},FPR_legit,6999,0.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.01
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_kem_mismatch,92,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",anomaly_pqc_over_tls12,100,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",model_gray_rsa_mimicry,10,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",net_high_loss_pqc,100,0.04
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_alg_mismatch,103,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",threat_data_exfil,90,1.0
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",ALL_anomalies,897,0.782608695652174
+6,tuned,"{'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1}",FPR_legit,6999,0.0008572653236176596
+7,default,{},anomaly_hybrid_pki,100,0.0
+7,default,{},anomaly_kem_mismatch,100,1.0
+7,default,{},anomaly_pqc_over_tls12,100,1.0
+7,default,{},model_gray_rsa_mimicry,69,1.0
+7,default,{},net_high_jitter_classic,100,1.0
+7,default,{},net_high_latency_pqc,100,1.0
+7,default,{},net_high_loss_pqc,100,0.03
+7,default,{},raf_alg_mismatch,101,1.0
+7,default,{},raf_downgrade_overt,100,1.0
+7,default,{},raf_robustness_malformed_keyshare,2,1.0
+7,default,{},threat_data_exfil,40,1.0
+7,default,{},ALL_anomalies,912,0.7839912280701754
+7,default,{},FPR_legit,7000,0.0007142857142857143
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_kem_mismatch,100,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_pqc_over_tls12,100,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",model_gray_rsa_mimicry,69,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_loss_pqc,100,0.02
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_alg_mismatch,101,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",threat_data_exfil,40,1.0
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",ALL_anomalies,912,0.7828947368421053
+7,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",FPR_legit,7000,0.0008571428571428571
+8,default,{},anomaly_hybrid_pki,100,0.0
+8,default,{},anomaly_kem_mismatch,100,1.0
+8,default,{},anomaly_pqc_over_tls12,100,1.0
+8,default,{},model_gray_rsa_mimicry,100,1.0
+8,default,{},net_high_jitter_classic,100,1.0
+8,default,{},net_high_latency_pqc,100,1.0
+8,default,{},net_high_loss_pqc,100,0.04
+8,default,{},raf_alg_mismatch,102,1.0
+8,default,{},raf_downgrade_overt,100,1.0
+8,default,{},raf_robustness_malformed_keyshare,2,1.0
+8,default,{},threat_data_exfil,1,1.0
+8,default,{},ALL_anomalies,905,0.7834254143646409
+8,default,{},FPR_legit,7000,0.001142857142857143
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_kem_mismatch,100,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_pqc_over_tls12,100,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",model_gray_rsa_mimicry,100,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_loss_pqc,100,0.03
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_alg_mismatch,102,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",threat_data_exfil,1,1.0
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",ALL_anomalies,905,0.7823204419889502
+8,tuned,"{'max_depth': 10, 'learning_rate': 0.05, 'min_child_weight': 1}",FPR_legit,7000,0.0007142857142857143
+9,default,{},anomaly_hybrid_pki,100,0.0
+9,default,{},anomaly_kem_mismatch,100,1.0
+9,default,{},anomaly_pqc_over_tls12,100,0.99
+9,default,{},net_high_jitter_classic,100,1.0
+9,default,{},net_high_latency_pqc,100,1.0
+9,default,{},net_high_loss_pqc,100,0.02
+9,default,{},raf_alg_mismatch,94,1.0
+9,default,{},raf_downgrade_overt,100,1.0
+9,default,{},raf_robustness_malformed_keyshare,2,1.0
+9,default,{},threat_data_exfil,81,1.0
+9,default,{},ALL_anomalies,877,0.7730900798175598
+9,default,{},FPR_legit,7000,0.00014285714285714287
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_hybrid_pki,100,0.01
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_kem_mismatch,100,1.0
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",anomaly_pqc_over_tls12,100,1.0
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_jitter_classic,100,1.0
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_latency_pqc,100,1.0
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",net_high_loss_pqc,100,0.01
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_alg_mismatch,94,1.0
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_downgrade_overt,100,1.0
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",raf_robustness_malformed_keyshare,2,1.0
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",threat_data_exfil,81,1.0
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",ALL_anomalies,877,0.774230330672748
+9,tuned,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",FPR_legit,7000,0.0005714285714285715

@@ -1,0 +1,8 @@
+,0
+any_trace_loss,0.044
+any_trace_twin,0.01
+handshake_tail_loss,0.036
+handshake_tail_twin,0.01
+over_200ms_loss,0.024
+over_200ms_twin,0.0
+twin_p99_ms,15.1954

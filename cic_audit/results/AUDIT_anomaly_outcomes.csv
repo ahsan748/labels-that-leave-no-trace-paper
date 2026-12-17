@@ -1,0 +1,12 @@
+scenario_id,n,success,incomplete,failure,server_record_present,bytes_median,duration_median_ms,client_share_median
+anomaly_hybrid_pki,500,1.0,0.0,0.0,1.0,10412.0,4.9228668214999995,1184.0
+anomaly_kem_mismatch,500,0.0,0.0,1.0,1.0,1573.0,0.128984451,1184.0
+anomaly_pqc_over_tls12,500,0.0,0.0,1.0,1.0,306.0,0.147461891,
+model_gray_rsa_mimicry,500,0.0,0.986,0.014,0.0,1590.0,0.0,1216.0
+net_high_jitter_classic,500,1.0,0.0,0.0,1.0,8272.0,219.46406365,32.0
+net_high_latency_pqc,500,1.0,0.0,0.0,1.0,16006.0,3051.467538,1184.0
+net_high_loss_pqc,500,1.0,0.0,0.0,1.0,18340.0,5.700469017,1184.0
+raf_alg_mismatch,500,0.0,0.0,1.0,1.0,1573.0,0.129938126,1184.0
+raf_downgrade_overt,500,1.0,0.0,0.0,1.0,9886.0,5.209922791,1184.0
+raf_robustness_malformed_keyshare,10,0.0,0.0,1.0,1.0,285.0,0.209093094,64.0
+threat_data_exfil,500,0.0,0.986,0.014,0.0,1500.0,0.0,1184.0

@@ -1,0 +1,3 @@
+a,b,shared_exact_vectors
+anomaly_kem_mismatch,raf_alg_mismatch,110
+model_gray_rsa_mimicry,threat_data_exfil,0

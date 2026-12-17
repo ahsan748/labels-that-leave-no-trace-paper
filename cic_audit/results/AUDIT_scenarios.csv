@@ -1,0 +1,12 @@
+scenario_id,sessions,kem,rule_flag_share
+anomaly_hybrid_pki,500,mlkem768,0.0
+anomaly_kem_mismatch,500,mlkem768,1.0
+anomaly_pqc_over_tls12,500,other,1.0
+model_gray_rsa_mimicry,500,other,1.0
+net_high_jitter_classic,500,x25519,0.0
+net_high_latency_pqc,500,mlkem768,0.0
+net_high_loss_pqc,500,mlkem768,0.0
+raf_alg_mismatch,500,mlkem768,1.0
+raf_downgrade_overt,500,mlkem768,0.0
+raf_robustness_malformed_keyshare,10,other,1.0
+threat_data_exfil,500,mlkem768,1.0

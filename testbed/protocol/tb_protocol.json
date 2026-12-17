@@ -1,0 +1,142 @@
+{
+  "H1_hybrid_pki_identifiable": "C2ST (RF, LR, kNN; 5-fold x 3) hybrid_pki vs twin, per KEM and pooled, sets T1-T4. Prediction: AUC >= 0.90 with T1-T3 (chain size is visible), contrasting CIC AUC 0.52.",
+  "H2_loss_label_vs_realised": "C2ST high_loss vs twin, (a) all high_loss sessions, (b) those with >= 1 retransmission, (c) those with none. Prediction: (b) AUC >= 0.90, (c) AUC < 0.65; share of (c) reported.",
+  "H3_kem_balanced_confound": "Leave-one-legitimate-KEM-out (all normal families of that KEM held out of train/val), false-alarm rate on the held-out normals, T1 vs T3, RF/XGB/LR, thresholds valF1 and fpr1, seeds 0-9. Prediction: lower than the CIC D_corr values for the same set type; report as is.",
+  "H4_cic_rule_on_modern_hybrid": "Apply the CIC rule logic (key-exchange group outside {X25519, ML-KEM-768, ML-KEM-1024} => 'Unknown' => anomaly) to the testbed normals. Prediction: 100% of X25519MLKEM768 normals flagged.",
+  "H5_detection": "Random stratified (scenario x KEM) 60/20/20 splits, seeds 0-9, RF/XGB/LR, sets T1-T4, thresholds valF1/fpr1: precision, recall, F1, FPR, ROC-AUC, PR-AUC, per-scenario recall (mean, sd, seeds x 200 bootstrap 95% interval). Plus leave-one-attack-out recall at fpr1 (T3).",
+  "H6_transfer_secondary": "Not run: CIC features cannot be recomputed exactly from pcaps (definitions not published); only qualitative comparison.",
+  "data": "testbed run1: gen.py seed 0, 300 sessions per legitimate family (12), 80 per attack x KEM (4 KEMs) for hybrid_pki, high_loss (10% random drop both directions), high_latency (150 ms per chunk), high_jitter (N(20,40) ms per chunk), data_exfil; downgrade_hrr 107 x 3 offered groups; kem_mismatch 80. Features from extract.py (tshark 4.x).",
+  "deviations": "Any change after this hash is reported as a deviation in the paper.",
+  "feature_groups": {
+    "crypto_identity": [
+      "ch_group",
+      "sh_group",
+      "ch_keyshare_len",
+      "ch_len"
+    ],
+    "protocol_outcome": [
+      "alert",
+      "app_data_records",
+      "tls_version",
+      "n_client_hello"
+    ],
+    "size": [
+      "c2s_bytes",
+      "s2c_bytes",
+      "srv_flight_bytes",
+      "srv_first_rec_len"
+    ],
+    "timing": [
+      "duration_ms",
+      "hs_ms",
+      "gap_mean_ms",
+      "gap_std_ms",
+      "gap_max_ms",
+      "gap_cv",
+      "size_entropy"
+    ],
+    "transport": [
+      "n_pkts",
+      "retrans",
+      "dup_ack",
+      "n_rst"
+    ]
+  },
+  "feature_sets": {
+    "T1_full": [
+      "ch_group",
+      "sh_group",
+      "ch_keyshare_len",
+      "ch_len",
+      "c2s_bytes",
+      "s2c_bytes",
+      "srv_flight_bytes",
+      "srv_first_rec_len",
+      "duration_ms",
+      "hs_ms",
+      "gap_mean_ms",
+      "gap_std_ms",
+      "gap_max_ms",
+      "gap_cv",
+      "size_entropy",
+      "n_pkts",
+      "retrans",
+      "dup_ack",
+      "n_rst",
+      "alert",
+      "app_data_records",
+      "tls_version",
+      "n_client_hello"
+    ],
+    "T2_no_crypto_identity": [
+      "c2s_bytes",
+      "s2c_bytes",
+      "srv_flight_bytes",
+      "srv_first_rec_len",
+      "duration_ms",
+      "hs_ms",
+      "gap_mean_ms",
+      "gap_std_ms",
+      "gap_max_ms",
+      "gap_cv",
+      "size_entropy",
+      "n_pkts",
+      "retrans",
+      "dup_ack",
+      "n_rst",
+      "alert",
+      "app_data_records",
+      "tls_version",
+      "n_client_hello"
+    ],
+    "T3_traffic_behaviour": [
+      "c2s_bytes",
+      "s2c_bytes",
+      "srv_flight_bytes",
+      "srv_first_rec_len",
+      "duration_ms",
+      "hs_ms",
+      "gap_mean_ms",
+      "gap_std_ms",
+      "gap_max_ms",
+      "gap_cv",
+      "size_entropy",
+      "n_pkts",
+      "retrans",
+      "dup_ack",
+      "n_rst"
+    ],
+    "T4_timing_transport": [
+      "duration_ms",
+      "hs_ms",
+      "gap_mean_ms",
+      "gap_std_ms",
+      "gap_max_ms",
+      "gap_cv",
+      "size_entropy",
+      "n_pkts",
+      "retrans",
+      "dup_ack",
+      "n_rst"
+    ]
+  },
+  "missing_values": "median of training data (NaN occurs only for failed handshakes)",
+  "models": {
+    "LR": "StandardScaler + LogisticRegression max_iter=3000",
+    "RF": "RandomForest n_estimators=200",
+    "XGB": "XGBClassifier n_estimators=200 logloss"
+  },
+  "thresholds": {
+    "fpr1": "99th percentile of validation normal scores",
+    "valF1": "maximise F1 on validation"
+  },
+  "twins": {
+    "data_exfil": "same as high_loss",
+    "downgrade_hrr": "normal sessions with KEM X25519 and an RSA-2048 certificate (what the session ends up as)",
+    "high_jitter": "same as high_loss",
+    "high_latency": "same as high_loss",
+    "high_loss": "normal sessions with the same KEM and certificate family",
+    "hybrid_pki": "normal sessions with the same KEM and an RSA-2048 or ML-DSA-65 certificate (the two chains it mixes)",
+    "kem_mismatch": "normal sessions with KEM ML-KEM-1024 and an RSA-2048 certificate"
+  }
+}

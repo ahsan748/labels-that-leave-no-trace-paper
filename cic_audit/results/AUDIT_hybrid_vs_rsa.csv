@@ -1,0 +1,12 @@
+field,hybrid_values,rsa_values
+total,10412,10412
+ch_record,1429,1429
+server_record,5322.0,5322.0
+client_size,1184.0,1184.0
+alg,mlkem768,mlkem768
+cert,"{""sig_alg"": ""N/A"", ""parsed"": false}","{""sig_alg"": ""N/A"", ""parsed"": false}"
+ctx,TLSv1.3,TLSv1.3
+replay,"""None""","""None"""
+outcome,Success,Success
+duration_ms (median),4.9228668212890625,4.945993423461914
+entropy_h (median),4.875,4.875

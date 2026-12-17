@@ -1,0 +1,16 @@
+,value
+cic_counts_A_B_N,12/6/482
+p_hat,0.0169071410347358
+pi_hat,0.31
+deviance_vs_saturated,3.3709392255332205e-07
+region_p_min,0.0024320075132679476
+region_p_max,0.1
+region_pi_min,0.025
+region_pi_max,1.0
+affected_sessions_min,12.5
+affected_sessions_max,500.0
+single_rate_p_lo,0.0024320075132679476
+single_rate_p_hi,0.010412232560483054
+single_rate_best_p,0.006412354795576917
+single_rate_deviance,0.00860254607428601
+highest_testbed_rate,0.1

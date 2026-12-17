@@ -1,0 +1,307 @@
+variant,model,threshold,family,mean,min,max
+P,LR,fpr1,loss p=0.5%,0.0,0.0,0.0
+P,LR,fpr1,loss p=1%,0.005,0.005,0.005
+P,LR,fpr1,loss p=10%,0.0,0.0,0.0
+P,LR,fpr1,loss p=2%,0.0,0.0,0.0
+P,LR,fpr1,loss p=5%,0.0,0.0,0.0
+P,LR,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+P,LR,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+P,LR,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+P,LR,fpr1,mlkem768+mldsa65,0.0,0.0,0.0
+P,LR,fpr1,mlkem768+mldsa87,0.0,0.0,0.0
+P,LR,fpr1,mlkem768+rsa,0.0,0.0,0.0
+P,LR,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+P,LR,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+P,LR,fpr1,x25519+rsa,0.0,0.0,0.0
+P,LR,fpr1,x25519+rsa3072,0.0,0.0,0.0
+P,LR,fpr1,x25519mlkem768+ecdsa_p256,1.0,1.0,1.0
+P,LR,fpr1,x25519mlkem768+rsa,1.0,1.0,1.0
+P,LR,valF1,loss p=0.5%,0.0,0.0,0.0
+P,LR,valF1,loss p=1%,0.0,0.0,0.0
+P,LR,valF1,loss p=10%,0.0,0.0,0.0
+P,LR,valF1,loss p=2%,0.0,0.0,0.0
+P,LR,valF1,loss p=5%,0.0,0.0,0.0
+P,LR,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+P,LR,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+P,LR,valF1,mlkem1024+rsa,0.0,0.0,0.0
+P,LR,valF1,mlkem768+mldsa65,0.0,0.0,0.0
+P,LR,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+P,LR,valF1,mlkem768+rsa,0.0,0.0,0.0
+P,LR,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+P,LR,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+P,LR,valF1,x25519+rsa,0.0,0.0,0.0
+P,LR,valF1,x25519+rsa3072,0.0,0.0,0.0
+P,LR,valF1,x25519mlkem768+ecdsa_p256,1.0,1.0,1.0
+P,LR,valF1,x25519mlkem768+rsa,1.0,1.0,1.0
+P,RF,fpr1,loss p=0.5%,0.0,0.0,0.0
+P,RF,fpr1,loss p=1%,0.0,0.0,0.0
+P,RF,fpr1,loss p=10%,0.0,0.0,0.0
+P,RF,fpr1,loss p=2%,0.0,0.0,0.0
+P,RF,fpr1,loss p=5%,0.0,0.0,0.0
+P,RF,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+P,RF,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+P,RF,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+P,RF,fpr1,mlkem768+mldsa65,0.0,0.0,0.0
+P,RF,fpr1,mlkem768+mldsa87,0.0,0.0,0.0
+P,RF,fpr1,mlkem768+rsa,0.0,0.0,0.0
+P,RF,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+P,RF,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+P,RF,fpr1,x25519+rsa,0.0,0.0,0.0
+P,RF,fpr1,x25519+rsa3072,0.0,0.0,0.0
+P,RF,fpr1,x25519mlkem768+ecdsa_p256,1.0,1.0,1.0
+P,RF,fpr1,x25519mlkem768+rsa,1.0,1.0,1.0
+P,RF,valF1,loss p=0.5%,0.0,0.0,0.0
+P,RF,valF1,loss p=1%,0.0,0.0,0.0
+P,RF,valF1,loss p=10%,0.0,0.0,0.0
+P,RF,valF1,loss p=2%,0.0,0.0,0.0
+P,RF,valF1,loss p=5%,0.0,0.0,0.0
+P,RF,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+P,RF,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+P,RF,valF1,mlkem1024+rsa,0.0,0.0,0.0
+P,RF,valF1,mlkem768+mldsa65,0.0,0.0,0.0
+P,RF,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+P,RF,valF1,mlkem768+rsa,0.0,0.0,0.0
+P,RF,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+P,RF,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+P,RF,valF1,x25519+rsa,0.0,0.0,0.0
+P,RF,valF1,x25519+rsa3072,0.0,0.0,0.0
+P,RF,valF1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+P,RF,valF1,x25519mlkem768+rsa,0.0,0.0,0.0
+P,XGB,fpr1,loss p=0.5%,0.0,0.0,0.0
+P,XGB,fpr1,loss p=1%,0.0,0.0,0.0
+P,XGB,fpr1,loss p=10%,0.0,0.0,0.0
+P,XGB,fpr1,loss p=2%,0.0,0.0,0.0
+P,XGB,fpr1,loss p=5%,0.0,0.0,0.0
+P,XGB,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+P,XGB,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+P,XGB,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+P,XGB,fpr1,mlkem768+mldsa65,0.0,0.0,0.0
+P,XGB,fpr1,mlkem768+mldsa87,0.0,0.0,0.0
+P,XGB,fpr1,mlkem768+rsa,0.0,0.0,0.0
+P,XGB,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+P,XGB,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+P,XGB,fpr1,x25519+rsa,0.0,0.0,0.0
+P,XGB,fpr1,x25519+rsa3072,0.0,0.0,0.0
+P,XGB,fpr1,x25519mlkem768+ecdsa_p256,1.0,1.0,1.0
+P,XGB,fpr1,x25519mlkem768+rsa,1.0,1.0,1.0
+P,XGB,valF1,loss p=0.5%,0.0,0.0,0.0
+P,XGB,valF1,loss p=1%,0.0,0.0,0.0
+P,XGB,valF1,loss p=10%,0.0,0.0,0.0
+P,XGB,valF1,loss p=2%,0.0,0.0,0.0
+P,XGB,valF1,loss p=5%,0.0,0.0,0.0
+P,XGB,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+P,XGB,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+P,XGB,valF1,mlkem1024+rsa,0.0,0.0,0.0
+P,XGB,valF1,mlkem768+mldsa65,0.0,0.0,0.0
+P,XGB,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+P,XGB,valF1,mlkem768+rsa,0.0,0.0,0.0
+P,XGB,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+P,XGB,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+P,XGB,valF1,x25519+rsa,0.0,0.0,0.0
+P,XGB,valF1,x25519+rsa3072,0.0,0.0,0.0
+P,XGB,valF1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+P,XGB,valF1,x25519mlkem768+rsa,0.0,0.0,0.0
+P-noenc,LR,fpr1,loss p=0.5%,0.0,0.0,0.0
+P-noenc,LR,fpr1,loss p=1%,0.0,0.0,0.0
+P-noenc,LR,fpr1,loss p=10%,0.0,0.0,0.0
+P-noenc,LR,fpr1,loss p=2%,0.0,0.0,0.0
+P-noenc,LR,fpr1,loss p=5%,0.0,0.0,0.0
+P-noenc,LR,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+P-noenc,LR,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+P-noenc,LR,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+P-noenc,LR,fpr1,mlkem768+mldsa65,0.0,0.0,0.0
+P-noenc,LR,fpr1,mlkem768+mldsa87,0.0,0.0,0.0
+P-noenc,LR,fpr1,mlkem768+rsa,0.0,0.0,0.0
+P-noenc,LR,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+P-noenc,LR,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+P-noenc,LR,fpr1,x25519+rsa,0.0,0.0,0.0
+P-noenc,LR,fpr1,x25519+rsa3072,0.0,0.0,0.0
+P-noenc,LR,fpr1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+P-noenc,LR,fpr1,x25519mlkem768+rsa,0.0,0.0,0.0
+P-noenc,LR,valF1,loss p=0.5%,0.0,0.0,0.0
+P-noenc,LR,valF1,loss p=1%,0.0,0.0,0.0
+P-noenc,LR,valF1,loss p=10%,0.0,0.0,0.0
+P-noenc,LR,valF1,loss p=2%,0.0,0.0,0.0
+P-noenc,LR,valF1,loss p=5%,0.0,0.0,0.0
+P-noenc,LR,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+P-noenc,LR,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+P-noenc,LR,valF1,mlkem1024+rsa,0.0,0.0,0.0
+P-noenc,LR,valF1,mlkem768+mldsa65,0.0,0.0,0.0
+P-noenc,LR,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+P-noenc,LR,valF1,mlkem768+rsa,0.0,0.0,0.0
+P-noenc,LR,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+P-noenc,LR,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+P-noenc,LR,valF1,x25519+rsa,0.0,0.0,0.0
+P-noenc,LR,valF1,x25519+rsa3072,0.0,0.0,0.0
+P-noenc,LR,valF1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+P-noenc,LR,valF1,x25519mlkem768+rsa,0.0,0.0,0.0
+P-noenc,RF,fpr1,loss p=0.5%,0.0,0.0,0.0
+P-noenc,RF,fpr1,loss p=1%,0.0,0.0,0.0
+P-noenc,RF,fpr1,loss p=10%,0.0,0.0,0.0
+P-noenc,RF,fpr1,loss p=2%,0.0,0.0,0.0
+P-noenc,RF,fpr1,loss p=5%,0.0,0.0,0.0
+P-noenc,RF,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+P-noenc,RF,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+P-noenc,RF,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+P-noenc,RF,fpr1,mlkem768+mldsa65,0.0,0.0,0.0
+P-noenc,RF,fpr1,mlkem768+mldsa87,0.0,0.0,0.0
+P-noenc,RF,fpr1,mlkem768+rsa,0.0,0.0,0.0
+P-noenc,RF,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+P-noenc,RF,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+P-noenc,RF,fpr1,x25519+rsa,0.0,0.0,0.0
+P-noenc,RF,fpr1,x25519+rsa3072,0.0,0.0,0.0
+P-noenc,RF,fpr1,x25519mlkem768+ecdsa_p256,1.0,1.0,1.0
+P-noenc,RF,fpr1,x25519mlkem768+rsa,1.0,1.0,1.0
+P-noenc,RF,valF1,loss p=0.5%,0.0,0.0,0.0
+P-noenc,RF,valF1,loss p=1%,0.0,0.0,0.0
+P-noenc,RF,valF1,loss p=10%,0.0,0.0,0.0
+P-noenc,RF,valF1,loss p=2%,0.0,0.0,0.0
+P-noenc,RF,valF1,loss p=5%,0.0,0.0,0.0
+P-noenc,RF,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+P-noenc,RF,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+P-noenc,RF,valF1,mlkem1024+rsa,0.0,0.0,0.0
+P-noenc,RF,valF1,mlkem768+mldsa65,0.0,0.0,0.0
+P-noenc,RF,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+P-noenc,RF,valF1,mlkem768+rsa,0.0,0.0,0.0
+P-noenc,RF,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+P-noenc,RF,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+P-noenc,RF,valF1,x25519+rsa,0.0,0.0,0.0
+P-noenc,RF,valF1,x25519+rsa3072,0.0,0.0,0.0
+P-noenc,RF,valF1,x25519mlkem768+ecdsa_p256,1.0,1.0,1.0
+P-noenc,RF,valF1,x25519mlkem768+rsa,1.0,1.0,1.0
+P-noenc,XGB,fpr1,loss p=0.5%,0.0,0.0,0.0
+P-noenc,XGB,fpr1,loss p=1%,0.0,0.0,0.0
+P-noenc,XGB,fpr1,loss p=10%,0.0,0.0,0.0
+P-noenc,XGB,fpr1,loss p=2%,0.0,0.0,0.0
+P-noenc,XGB,fpr1,loss p=5%,0.0,0.0,0.0
+P-noenc,XGB,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+P-noenc,XGB,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+P-noenc,XGB,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+P-noenc,XGB,fpr1,mlkem768+mldsa65,0.0,0.0,0.0
+P-noenc,XGB,fpr1,mlkem768+mldsa87,0.0,0.0,0.0
+P-noenc,XGB,fpr1,mlkem768+rsa,0.0,0.0,0.0
+P-noenc,XGB,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+P-noenc,XGB,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+P-noenc,XGB,fpr1,x25519+rsa,0.0,0.0,0.0
+P-noenc,XGB,fpr1,x25519+rsa3072,0.0,0.0,0.0
+P-noenc,XGB,fpr1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+P-noenc,XGB,fpr1,x25519mlkem768+rsa,0.0,0.0,0.0
+P-noenc,XGB,valF1,loss p=0.5%,0.0,0.0,0.0
+P-noenc,XGB,valF1,loss p=1%,0.0,0.0,0.0
+P-noenc,XGB,valF1,loss p=10%,0.0,0.0,0.0
+P-noenc,XGB,valF1,loss p=2%,0.0,0.0,0.0
+P-noenc,XGB,valF1,loss p=5%,0.0,0.0,0.0
+P-noenc,XGB,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+P-noenc,XGB,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+P-noenc,XGB,valF1,mlkem1024+rsa,0.0,0.0,0.0
+P-noenc,XGB,valF1,mlkem768+mldsa65,0.0,0.0,0.0
+P-noenc,XGB,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+P-noenc,XGB,valF1,mlkem768+rsa,0.0,0.0,0.0
+P-noenc,XGB,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+P-noenc,XGB,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+P-noenc,XGB,valF1,x25519+rsa,0.0,0.0,0.0
+P-noenc,XGB,valF1,x25519+rsa3072,0.0,0.0,0.0
+P-noenc,XGB,valF1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+P-noenc,XGB,valF1,x25519mlkem768+rsa,0.0,0.0,0.0
+PT,LR,fpr1,loss p=0.5%,0.055,0.055,0.055
+PT,LR,fpr1,loss p=1%,0.05,0.05,0.05
+PT,LR,fpr1,loss p=10%,0.44,0.44,0.44
+PT,LR,fpr1,loss p=2%,0.11,0.11,0.11
+PT,LR,fpr1,loss p=5%,0.235,0.235,0.235
+PT,LR,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+PT,LR,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+PT,LR,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+PT,LR,fpr1,mlkem768+mldsa65,0.03333333333333333,0.03333333333333333,0.03333333333333333
+PT,LR,fpr1,mlkem768+mldsa87,0.04,0.04,0.04
+PT,LR,fpr1,mlkem768+rsa,0.0,0.0,0.0
+PT,LR,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+PT,LR,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+PT,LR,fpr1,x25519+rsa,0.0,0.0,0.0
+PT,LR,fpr1,x25519+rsa3072,0.0,0.0,0.0
+PT,LR,fpr1,x25519mlkem768+ecdsa_p256,1.0,1.0,1.0
+PT,LR,fpr1,x25519mlkem768+rsa,1.0,1.0,1.0
+PT,LR,valF1,loss p=0.5%,0.035,0.035,0.035
+PT,LR,valF1,loss p=1%,0.025,0.025,0.025
+PT,LR,valF1,loss p=10%,0.39,0.39,0.39
+PT,LR,valF1,loss p=2%,0.08,0.08,0.08
+PT,LR,valF1,loss p=5%,0.195,0.195,0.195
+PT,LR,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+PT,LR,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+PT,LR,valF1,mlkem1024+rsa,0.0,0.0,0.0
+PT,LR,valF1,mlkem768+mldsa65,0.0033333333333333335,0.0033333333333333335,0.0033333333333333335
+PT,LR,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+PT,LR,valF1,mlkem768+rsa,0.0,0.0,0.0
+PT,LR,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+PT,LR,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+PT,LR,valF1,x25519+rsa,0.0,0.0,0.0
+PT,LR,valF1,x25519+rsa3072,0.0,0.0,0.0
+PT,LR,valF1,x25519mlkem768+ecdsa_p256,1.0,1.0,1.0
+PT,LR,valF1,x25519mlkem768+rsa,1.0,1.0,1.0
+PT,RF,fpr1,loss p=0.5%,0.091,0.085,0.095
+PT,RF,fpr1,loss p=1%,0.06999999999999999,0.06,0.08
+PT,RF,fpr1,loss p=10%,0.4050000000000001,0.405,0.405
+PT,RF,fpr1,loss p=2%,0.11200000000000002,0.105,0.115
+PT,RF,fpr1,loss p=5%,0.257,0.255,0.26
+PT,RF,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+PT,RF,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+PT,RF,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+PT,RF,fpr1,mlkem768+mldsa65,0.05266666666666666,0.04666666666666667,0.06
+PT,RF,fpr1,mlkem768+mldsa87,0.04,0.04,0.04
+PT,RF,fpr1,mlkem768+rsa,0.08,0.08,0.08
+PT,RF,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+PT,RF,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+PT,RF,fpr1,x25519+rsa,0.0,0.0,0.0
+PT,RF,fpr1,x25519+rsa3072,0.0,0.0,0.0
+PT,RF,fpr1,x25519mlkem768+ecdsa_p256,0.9960000000000001,0.98,1.0
+PT,RF,fpr1,x25519mlkem768+rsa,1.0,1.0,1.0
+PT,RF,valF1,loss p=0.5%,0.035,0.035,0.035
+PT,RF,valF1,loss p=1%,0.025,0.025,0.025
+PT,RF,valF1,loss p=10%,0.39,0.39,0.39
+PT,RF,valF1,loss p=2%,0.08,0.08,0.08
+PT,RF,valF1,loss p=5%,0.195,0.195,0.195
+PT,RF,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+PT,RF,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+PT,RF,valF1,mlkem1024+rsa,0.0,0.0,0.0
+PT,RF,valF1,mlkem768+mldsa65,0.003333333333333333,0.0033333333333333335,0.0033333333333333335
+PT,RF,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+PT,RF,valF1,mlkem768+rsa,0.0,0.0,0.0
+PT,RF,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+PT,RF,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+PT,RF,valF1,x25519+rsa,0.0,0.0,0.0
+PT,RF,valF1,x25519+rsa3072,0.0,0.0,0.0
+PT,RF,valF1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+PT,RF,valF1,x25519mlkem768+rsa,0.0,0.0,0.0
+PT,XGB,fpr1,loss p=0.5%,0.065,0.065,0.065
+PT,XGB,fpr1,loss p=1%,0.05500000000000001,0.055,0.055
+PT,XGB,fpr1,loss p=10%,0.4149999999999999,0.415,0.415
+PT,XGB,fpr1,loss p=2%,0.10500000000000001,0.105,0.105
+PT,XGB,fpr1,loss p=5%,0.23000000000000004,0.23,0.23
+PT,XGB,fpr1,mlkem1024+mldsa65,0.0,0.0,0.0
+PT,XGB,fpr1,mlkem1024+mldsa87,0.0,0.0,0.0
+PT,XGB,fpr1,mlkem1024+rsa,0.0,0.0,0.0
+PT,XGB,fpr1,mlkem768+mldsa65,0.04666666666666667,0.04666666666666667,0.04666666666666667
+PT,XGB,fpr1,mlkem768+mldsa87,0.0,0.0,0.0
+PT,XGB,fpr1,mlkem768+rsa,0.0,0.0,0.0
+PT,XGB,fpr1,x25519+ecdsa_p256,0.0,0.0,0.0
+PT,XGB,fpr1,x25519+ecdsa_p384,0.0,0.0,0.0
+PT,XGB,fpr1,x25519+rsa,0.0,0.0,0.0
+PT,XGB,fpr1,x25519+rsa3072,0.0,0.0,0.0
+PT,XGB,fpr1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+PT,XGB,fpr1,x25519mlkem768+rsa,0.0,0.0,0.0
+PT,XGB,valF1,loss p=0.5%,0.035,0.035,0.035
+PT,XGB,valF1,loss p=1%,0.025,0.025,0.025
+PT,XGB,valF1,loss p=10%,0.39,0.39,0.39
+PT,XGB,valF1,loss p=2%,0.08,0.08,0.08
+PT,XGB,valF1,loss p=5%,0.195,0.195,0.195
+PT,XGB,valF1,mlkem1024+mldsa65,0.0,0.0,0.0
+PT,XGB,valF1,mlkem1024+mldsa87,0.0,0.0,0.0
+PT,XGB,valF1,mlkem1024+rsa,0.0,0.0,0.0
+PT,XGB,valF1,mlkem768+mldsa65,0.003333333333333333,0.0033333333333333335,0.0033333333333333335
+PT,XGB,valF1,mlkem768+mldsa87,0.0,0.0,0.0
+PT,XGB,valF1,mlkem768+rsa,0.0,0.0,0.0
+PT,XGB,valF1,x25519+ecdsa_p256,0.0,0.0,0.0
+PT,XGB,valF1,x25519+ecdsa_p384,0.0,0.0,0.0
+PT,XGB,valF1,x25519+rsa,0.0,0.0,0.0
+PT,XGB,valF1,x25519+rsa3072,0.0,0.0,0.0
+PT,XGB,valF1,x25519mlkem768+ecdsa_p256,0.0,0.0,0.0
+PT,XGB,valF1,x25519mlkem768+rsa,0.0,0.0,0.0

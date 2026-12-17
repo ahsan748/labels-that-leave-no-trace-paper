@@ -1,0 +1,26 @@
+{
+ "anomaly_hybrid_pki": {
+  "fingerprint_RF": 0.512,
+  "fingerprint_LR": 0.508,
+  "fingerprint_kNN": 0.505,
+  "time_block_RF": 0.509,
+  "time_block_LR": 0.507,
+  "time_block_kNN": 0.473,
+  "perm_p_fp_grouped": 0.24752475247524752,
+  "obs_rf": 0.513,
+  "null_95pct": 0.532,
+  "n_fp_groups": 3999
+ },
+ "net_high_loss_pqc": {
+  "fingerprint_RF": 0.55,
+  "fingerprint_LR": 0.542,
+  "fingerprint_kNN": 0.531,
+  "time_block_RF": 0.551,
+  "time_block_LR": 0.545,
+  "time_block_kNN": 0.526,
+  "perm_p_fp_grouped": 0.039603960396039604,
+  "obs_rf": 0.544,
+  "null_95pct": 0.54,
+  "n_fp_groups": 3997
+ }
+}

@@ -1,0 +1,6 @@
+scenario,outcome,label,total,sessions,ch,rest,note
+threat_data_exfil,Incomplete,data exfiltration,1500,493,1429,0,incomplete: ClientHello only
+model_gray_rsa_mimicry,Incomplete,mimicry,1590,493,1519,0,incomplete: ClientHello only
+anomaly_hybrid_pki,Success,hybrid PKI (anomaly),10412,500,1429,8912,"10,412 B (all 500)"
+normal_mlkem768_rsa_cert,Success,ML-KEM-768 + RSA-2048,10412,3500,1429,8912,"10,412 B (all 3,500)"
+normal_mlkem768_mldsa65_cert,Success,ML-KEM-768 + ML-DSA-65,18340,3500,1429,16840,"18,340 B (all 3,500)"

@@ -1,0 +1,17 @@
+field,statistic,page,release,n_release
+e6b_flow_duration_ms,mean,210.45,46.04,40010
+e6b_flow_duration_ms,median,148.2,5.38,40010
+e6b_flow_duration_ms,min,,0.0,40010
+e6b_flow_duration_ms,max,12050.1,4522.22,40010
+e2c_total_bytes,mean,4102.3,12734.86,40010
+e2c_total_bytes,median,5316,10412.0,40010
+e2c_total_bytes,min,,285.0,40010
+e2c_total_bytes,max,18450,22615.0,40010
+e5_entropy_c,mean,5.82,5.29,37500
+e5_entropy_c,median,5.91,5.78,37500
+e5_entropy_c,min,,4.0,37500
+e5_entropy_c,max,7.99,6.11,37500
+e2_client_record_len,mean,245.1,1100.27,40010
+e2_client_record_len,median,180,1429.0,40010
+e2_client_record_len,min,64,129.0,40010
+e2_client_record_len,max,1024,1813.0,40010

@@ -1,0 +1,13 @@
+Data licence
+
+The result tables (cic_audit/results/, testbed/results/), the figure-source data and figures
+(figures_data/), the testbed per-session data and ClientHello captures (testbed/data/) and the
+testbed certificates (testbed/certs/) in this repository are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 The authors of "Labels That Leave No Trace".
+
+This licence does not cover the CIC-PQC_OAV dataset or the Junaid et al. derivative dataset,
+which are not included in this repository and remain subject to their owners' terms.
+The software in this repository is licensed separately under the MIT licence (see LICENSE).

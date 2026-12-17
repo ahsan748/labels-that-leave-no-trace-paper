@@ -1,0 +1,120 @@
+{
+ "mode": "handshake_only",
+ "direct": true,
+ "srv_port": 5004,
+ "servers": [
+  [
+   "rsa",
+   "rsa",
+   "X25519MLKEM768:X25519:MLKEM768:MLKEM1024:SecP256r1MLKEM768"
+  ],
+  [
+   "rsa3072",
+   "rsa3072",
+   "X25519MLKEM768:X25519:MLKEM768:MLKEM1024:SecP256r1MLKEM768"
+  ],
+  [
+   "ecdsa_p256",
+   "ecdsa_p256",
+   "X25519MLKEM768:X25519:MLKEM768:MLKEM1024:SecP256r1MLKEM768"
+  ],
+  [
+   "ecdsa_p384",
+   "ecdsa_p384",
+   "X25519MLKEM768:X25519:MLKEM768:MLKEM1024:SecP256r1MLKEM768"
+  ],
+  [
+   "mldsa65",
+   "mldsa65",
+   "X25519MLKEM768:X25519:MLKEM768:MLKEM1024:SecP256r1MLKEM768"
+  ],
+  [
+   "mldsa87",
+   "mldsa87",
+   "X25519MLKEM768:X25519:MLKEM768:MLKEM1024:SecP256r1MLKEM768"
+  ],
+  [
+   "hybridpki",
+   "hybridpki",
+   "X25519MLKEM768:X25519:MLKEM768:MLKEM1024:SecP256r1MLKEM768"
+  ],
+  [
+   "classic_rsa",
+   "rsa",
+   "X25519"
+  ],
+  [
+   "nombkem1024_rsa",
+   "rsa",
+   "X25519:MLKEM768:X25519MLKEM768"
+  ]
+ ],
+ "ports": {
+  "rsa": 5000,
+  "rsa3072": 5001,
+  "ecdsa_p256": 5002,
+  "ecdsa_p384": 5003,
+  "mldsa65": 5004,
+  "mldsa87": 5005,
+  "hybridpki": 5006,
+  "classic_rsa": 5007,
+  "nombkem1024_rsa": 5008
+ },
+ "normal": [
+  [
+   "x25519",
+   "rsa"
+  ],
+  [
+   "x25519",
+   "rsa3072"
+  ],
+  [
+   "x25519",
+   "ecdsa_p256"
+  ],
+  [
+   "x25519",
+   "ecdsa_p384"
+  ],
+  [
+   "mlkem768",
+   "rsa"
+  ],
+  [
+   "mlkem768",
+   "mldsa65"
+  ],
+  [
+   "mlkem768",
+   "mldsa87"
+  ],
+  [
+   "mlkem1024",
+   "rsa"
+  ],
+  [
+   "mlkem1024",
+   "mldsa65"
+  ],
+  [
+   "mlkem1024",
+   "mldsa87"
+  ],
+  [
+   "x25519mlkem768",
+   "rsa"
+  ],
+  [
+   "x25519mlkem768",
+   "ecdsa_p256"
+  ]
+ ],
+ "rates": [
+  0.005,
+  0.01,
+  0.02
+ ],
+ "seed": 5,
+ "n": 1600
+}

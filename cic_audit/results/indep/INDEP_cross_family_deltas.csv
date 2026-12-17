@@ -1,0 +1,5 @@
+from,to,observed,predicted,residual
+normal_mlkem768_rsa_cert,normal_mlkem1024_rsa_cert,867,864,3
+normal_mlkem768_mldsa65_cert,normal_mlkem1024_mldsa65_cert,867,864,3
+normal_mlkem768_mldsa87_cert,normal_mlkem1024_mldsa87_cert,867,864,3
+normal_X25519_rsa_cert,normal_mlkem768_rsa_cert,2206,2200,6

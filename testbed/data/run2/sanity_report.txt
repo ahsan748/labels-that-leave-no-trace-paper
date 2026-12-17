@@ -1,0 +1,92 @@
+sessions 5601 | unmatched 0 | port reuse 928
+
+== counts, outcome, negotiated group ==
+                                                   n  success         offered      negotiated  hrr
+scenario                         kem                                                              
+data_exfil                       mlkem1024        80      1.0       mlkem1024       mlkem1024  0.0
+                                 mlkem768         80      1.0        mlkem768        mlkem768  0.0
+                                 x25519           80      1.0          x25519          x25519  0.0
+                                 x25519mlkem768   80      1.0  x25519mlkem768  x25519mlkem768  0.0
+downgrade_hrr                    mlkem1024       107      1.0       mlkem1024          x25519  1.0
+                                 mlkem768        107      1.0        mlkem768          x25519  1.0
+                                 x25519mlkem768  107      1.0  x25519mlkem768          x25519  1.0
+high_jitter                      mlkem1024        80      1.0       mlkem1024       mlkem1024  0.0
+                                 mlkem768         80      1.0        mlkem768        mlkem768  0.0
+                                 x25519           80      1.0          x25519          x25519  0.0
+                                 x25519mlkem768   80      1.0  x25519mlkem768  x25519mlkem768  0.0
+high_latency                     mlkem1024        80      1.0       mlkem1024       mlkem1024  0.0
+                                 mlkem768         80      1.0        mlkem768        mlkem768  0.0
+                                 x25519           80      1.0          x25519          x25519  0.0
+                                 x25519mlkem768   80      1.0  x25519mlkem768  x25519mlkem768  0.0
+high_loss                        mlkem1024        80      1.0       mlkem1024       mlkem1024  0.0
+                                 mlkem768         80      1.0        mlkem768        mlkem768  0.0
+                                 x25519           80      1.0          x25519          x25519  0.0
+                                 x25519mlkem768   80      1.0  x25519mlkem768  x25519mlkem768  0.0
+hybrid_pki                       mlkem1024        80      1.0       mlkem1024       mlkem1024  0.0
+                                 mlkem768         80      1.0        mlkem768        mlkem768  0.0
+                                 x25519           80      1.0          x25519          x25519  0.0
+                                 x25519mlkem768   80      1.0  x25519mlkem768  x25519mlkem768  0.0
+kem_mismatch                     mlkem1024        80      0.0       mlkem1024            none  0.0
+normal_mlkem1024_mldsa65         mlkem1024       300      1.0       mlkem1024       mlkem1024  0.0
+normal_mlkem1024_mldsa87         mlkem1024       300      1.0       mlkem1024       mlkem1024  0.0
+normal_mlkem1024_rsa             mlkem1024       300      1.0       mlkem1024       mlkem1024  0.0
+normal_mlkem768_mldsa65          mlkem768        300      1.0        mlkem768        mlkem768  0.0
+normal_mlkem768_mldsa87          mlkem768        300      1.0        mlkem768        mlkem768  0.0
+normal_mlkem768_rsa              mlkem768        300      1.0        mlkem768        mlkem768  0.0
+normal_x25519_ecdsa_p256         x25519          300      1.0          x25519          x25519  0.0
+normal_x25519_ecdsa_p384         x25519          300      1.0          x25519          x25519  0.0
+normal_x25519_rsa                x25519          300      1.0          x25519          x25519  0.0
+normal_x25519_rsa3072            x25519          300      1.0          x25519          x25519  0.0
+normal_x25519mlkem768_ecdsa_p256 x25519mlkem768  300      1.0  x25519mlkem768  x25519mlkem768  0.0
+normal_x25519mlkem768_rsa        x25519mlkem768  300      1.0  x25519mlkem768  x25519mlkem768  0.0
+
+normal sessions not as intended: 0
+
+== realised impairment ==
+high_loss      retrans>=1 0.67 | hs_ms med     4.7 | gap_cv med 4.25 | c2s med      2916 | srv_flight med    3307
+high_latency   retrans>=1 0.01 | hs_ms med   309.3 | gap_cv med 3.26 | c2s med      2631 | srv_flight med    3307
+high_jitter    retrans>=1 0.00 | hs_ms med    65.9 | gap_cv med 3.11 | c2s med      2508 | srv_flight med    3307
+data_exfil     retrans>=1 0.03 | hs_ms med     4.1 | gap_cv med 17.65 | c2s med   1462642 | srv_flight med    3307
+hybrid_pki     retrans>=1 0.00 | hs_ms med     4.6 | gap_cv med 3.61 | c2s med      2712 | srv_flight med    8050
+downgrade_hrr  retrans>=1 0.00 | hs_ms med     4.2 | gap_cv med 3.37 | c2s med      3239 | srv_flight med    2213
+normals        retrans>=1 0.001 | hs_ms med     4.3 | gap_cv med 3.57 | c2s med      2605
+
+== server flight bytes by certificate (successful sessions, no HRR) ==
+              median                                      min                                      max                               
+kem        mlkem1024 mlkem768 x25519 x25519mlkem768 mlkem1024 mlkem768 x25519 x25519mlkem768 mlkem1024 mlkem768 x25519 x25519mlkem768
+cert                                                                                                                                 
+ecdsa_p256      <NA>     <NA>   1280           2352      <NA>     <NA>   1279           2350      <NA>     <NA>   1281           2353
+ecdsa_p384      <NA>     <NA>   1432           <NA>      <NA>     <NA>   1430           <NA>      <NA>     <NA>   1433           <NA>
+hybridpki       8522     8042   6986           8058      8522     8042   6986           8058      8522     8042   6986           8058
+mldsa65        16294    15814   <NA>           <NA>     16294    15814   <NA>           <NA>     16294    15814   <NA>           <NA>
+mldsa87        21528    21048   <NA>           <NA>     21528    21048   <NA>           <NA>     21528    21048   <NA>           <NA>
+rsa             3771     3291   2235           3307      3771     3291   2235           3307      3771     3291   2235           3307
+rsa3072         <NA>     <NA>   2887           <NA>      <NA>     <NA>   2887           <NA>      <NA>     <NA>   2887           <NA>
+
+== time order: is scenario confounded with capture time? ==
+t_bin      0      1      2      3      4      5      6      7      8      9
+label                                                                      
+0      0.651  0.682  0.623  0.646  0.636  0.641  0.607  0.645  0.643  0.654
+1      0.349  0.318  0.377  0.354  0.364  0.359  0.393  0.355  0.357  0.346
+
+== behaviour distribution equal across scenarios (number of rounds) ==
+scenario
+data_exfil                          2.48
+downgrade_hrr                       2.59
+high_jitter                         2.32
+high_latency                        2.50
+high_loss                           2.49
+hybrid_pki                          2.49
+kem_mismatch                        2.48
+normal_mlkem1024_mldsa65            2.47
+normal_mlkem1024_mldsa87            2.48
+normal_mlkem1024_rsa                2.52
+normal_mlkem768_mldsa65             2.41
+normal_mlkem768_mldsa87             2.42
+normal_mlkem768_rsa                 2.52
+normal_x25519_ecdsa_p256            2.53
+normal_x25519_ecdsa_p384            2.56
+normal_x25519_rsa                   2.51
+normal_x25519_rsa3072               2.52
+normal_x25519mlkem768_ecdsa_p256    2.55
+normal_x25519mlkem768_rsa           2.50

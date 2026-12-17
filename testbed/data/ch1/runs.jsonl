@@ -1,0 +1,23 @@
+{"client": "tlsapp_X25519", "n": 20, "last": "{\"sport\":42336,\"outcome\":\"Success\",\"version\":\"TLSv1.3\",\"group\":\"x25519\",\"cipher\":\"TLS_AES_256_GCM_SHA384\",\"sigalg\":\"rsa_pss_rsae_sha256\",\"handshake_ms\":5.267,\"total_ms\":6.813,\"err\":\"\"}"}
+{"client": "tlsapp_MLKEM768", "n": 20, "last": "{\"sport\":43740,\"outcome\":\"Success\",\"version\":\"TLSv1.3\",\"group\":\"MLKEM768\",\"cipher\":\"TLS_AES_256_GCM_SHA384\",\"sigalg\":\"rsa_pss_rsae_sha256\",\"handshake_ms\":4.263,\"total_ms\":5.745,\"err\":\"\"}"}
+{"client": "tlsapp_MLKEM1024", "n": 20, "last": "{\"sport\":43904,\"outcome\":\"Success\",\"version\":\"TLSv1.3\",\"group\":\"MLKEM1024\",\"cipher\":\"TLS_AES_256_GCM_SHA384\",\"sigalg\":\"rsa_pss_rsae_sha256\",\"handshake_ms\":4.622,\"total_ms\":5.782,\"err\":\"\"}"}
+{"client": "tlsapp_X25519MLKEM768", "n": 20, "last": "{\"sport\":44104,\"outcome\":\"Success\",\"version\":\"TLSv1.3\",\"group\":\"X25519MLKEM768\",\"cipher\":\"TLS_AES_256_GCM_SHA384\",\"sigalg\":\"rsa_pss_rsae_sha256\",\"handshake_ms\":4.538,\"total_ms\":5.645,\"err\":\"\"}"}
+{"client": "sclient_default", "n": 20, "last": ""}
+{"client": "sclient_default_nosni", "n": 20, "last": ""}
+{"client": "sclient_X25519", "n": 20, "last": ""}
+{"client": "sclient_X25519_nosni", "n": 20, "last": ""}
+{"client": "sclient_MLKEM768", "n": 20, "last": ""}
+{"client": "sclient_MLKEM768_nosni", "n": 20, "last": ""}
+{"client": "sclient_MLKEM1024", "n": 20, "last": ""}
+{"client": "sclient_MLKEM1024_nosni", "n": 20, "last": ""}
+{"client": "sclient_X25519MLKEM768", "n": 20, "last": ""}
+{"client": "sclient_X25519MLKEM768_nosni", "n": 20, "last": ""}
+{"client": "python35_default", "n": 20, "last": "{\"outcome\": \"Success\", \"version\": \"TLSv1.3\", \"lib\": \"OpenSSL 3.5.4 30 Sep 2025\"}"}
+{"client": "python35_X25519", "n": 20, "last": "{\"outcome\": \"Success\", \"version\": \"TLSv1.3\", \"lib\": \"OpenSSL 3.5.4 30 Sep 2025\"}"}
+{"client": "python35_MLKEM768", "n": 20, "last": "{\"outcome\": \"Success\", \"version\": \"TLSv1.3\", \"lib\": \"OpenSSL 3.5.4 30 Sep 2025\"}"}
+{"client": "python35_MLKEM1024", "n": 20, "last": "{\"outcome\": \"Success\", \"version\": \"TLSv1.3\", \"lib\": \"OpenSSL 3.5.4 30 Sep 2025\"}"}
+{"client": "python35_X25519MLKEM768", "n": 20, "last": "{\"outcome\": \"Success\", \"version\": \"TLSv1.3\", \"lib\": \"OpenSSL 3.5.4 30 Sep 2025\"}"}
+{"client": "go_default", "n": 20, "last": "{\"outcome\":\"Success\",\"version\":772}"}
+{"client": "chromium", "n": 10, "last": "Done"}
+{"client": "chromium", "n": 10, "last": "Done"}
+{"client": "chromium", "n": 10, "last": "Done"}

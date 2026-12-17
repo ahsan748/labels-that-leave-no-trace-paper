@@ -1,0 +1,48 @@
+n_sessions=40010 n_scenarios=21
+
+[C1] hybrid_pki vs normal_mlkem768_rsa: value sets per field
+  e1_alg_suite       hybrid={'mlkem768': 500} normal={'mlkem768': 3500} same_values=True
+  client_size        hybrid={1184: 500} normal={1184: 3500} same_values=True
+  client_record_len  hybrid={1429: 500} normal={1429: 3500} same_values=True
+  server_record_len  hybrid={5322: 500} normal={5322: 3500} same_values=True
+  e2c_total_bytes    hybrid={10412: 500} normal={10412: 3500} same_values=True
+  sig_alg            hybrid={'N/A': 500} normal={'N/A': 3500} same_values=True
+  parsed             hybrid={False: 500} normal={False: 3500} same_values=True
+  e8_proto_context   hybrid={'TLSv1.3': 500} normal={'TLSv1.3': 3500} same_values=True
+  e9_conn_outcome    hybrid={'Success': 500} normal={'Success': 3500} same_values=True
+  e7_replay_flags    hybrid={'None': 500} normal={'None': 3500} same_values=True
+  C1 identical value sets on all fields: True
+  duration median hybrid=4.924 normal=4.946
+  hybrid timestamps 2025-11-29 .. 2025-11-29; normal 2025-11-27 .. 2025-11-27
+  exact (duration,e5,e6,total) duplicates hybrid vs normal: 2
+
+[C2] single-frame identity total == CH + 5 + 66 for flows without a server record
+  model_gray_rsa_mimicry               n= 500 no_server= 500 identity_holds= 493 zero_duration= 493 totals={1590: 493, 1663: 7}
+  threat_data_exfil                    n= 500 no_server= 500 identity_holds= 493 zero_duration= 493 totals={1500: 493, 1573: 7}
+  totals above a 1514-B Ethernet frame (MTU 1500): [('model_gray_rsa_mimicry', 1590), ('model_gray_rsa_mimicry', 1663), ('threat_data_exfil', 1573)]
+
+[C2b] two-record identity total == (CH + 71) + (server record + 71) where a server record is released
+  anomaly_kem_mismatch                 with_server_record= 500 identity_holds= 500
+  anomaly_pqc_over_tls12               with_server_record= 500 identity_holds= 500
+  raf_alg_mismatch                     with_server_record= 500 identity_holds= 500
+  (successful handshakes carry further frames and never satisfy the two-record identity)
+
+[C3] exfiltration
+  n=500 outcomes={'Incomplete': 493, 'Failure': 7} server_record_len={'N/A': 500} sig={'N/A': 500}
+  bytes beyond the ClientHello frame: {0: 493, 73: 7}
+
+[C4] cross-family deltas of the modal total (same certificate)
+  normal_X25519_ecdsa_p256_cert        modal_total=  7643 (1767 of 3500)
+  normal_X25519_ecdsa_p384_cert        modal_total=  7735 (1711 of 3500)
+  normal_X25519_rsa3072_cert           modal_total=  8606 (3500 of 3500)
+  normal_X25519_rsa_cert               modal_total=  8206 (3500 of 3500)
+  normal_mlkem1024_mldsa65_cert        modal_total= 19207 (3500 of 3500)
+  normal_mlkem1024_mldsa87_cert        modal_total= 22549 (3495 of 3500)
+  normal_mlkem1024_rsa_cert            modal_total= 11279 (3500 of 3500)
+  normal_mlkem768_mldsa65_cert         modal_total= 18340 (3500 of 3500)
+  normal_mlkem768_mldsa87_cert         modal_total= 21682 (3496 of 3500)
+  normal_mlkem768_rsa_cert             modal_total= 10412 (3500 of 3500)
+  normal_mlkem768_rsa_cert -> normal_mlkem1024_rsa_cert observed=867 predicted=864 (CH +384, server share +480) residual=3
+  normal_mlkem768_mldsa65_cert -> normal_mlkem1024_mldsa65_cert observed=867 predicted=864 (CH +384, server share +480) residual=3
+  normal_mlkem768_mldsa87_cert -> normal_mlkem1024_mldsa87_cert observed=867 predicted=864 (CH +384, server share +480) residual=3
+  normal_X25519_rsa_cert -> normal_mlkem768_rsa_cert observed=2206 predicted=2200 (CH +1144, server share +1056) residual=6
